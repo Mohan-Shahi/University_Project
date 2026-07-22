@@ -1,0 +1,59 @@
+*{
+    margin:0;
+    padding: 0;
+}
+
+
+body{
+  background: #fcf9ee;
+  font-family: 'Inter', sans-serif;
+}
+
+.site-nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 38px;
+  border-bottom: 1px solid rgba(22, 26, 22, 0.12);
+}
+
+.brand_link{
+  text-decoration: none;
+}
+
+.brand {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 21px;
+    display: flex;
+    align-items: center;
+    color: #161A16;
+    gap: 7px;
+}
+
+
+.brand .dotkey {
+    width: 7px;
+    height: 7px;
+    background: #B8863B;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.nav-links {
+  display: flex;
+  gap: 50px;
+}
+
+.nav-links a{
+  text-decoration: none;
+  color: #161A16;
+  font-weight: 500;
+  font-size: 17px;
+}
+
+.active{
+  border-bottom: 2px solid #B8863B;
+  padding-bottom: 4px;
+  transition: border 0.3s ease ;
+}
